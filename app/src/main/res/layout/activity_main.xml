@@ -7,17 +7,8 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
     <androidx.constraintlayout.widget.Guideline
-        android:id="@+id/guideline9"
+        android:id="@+id/rightguid"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginEnd="424dp"
@@ -26,10 +17,46 @@
         app:layout_constraintGuide_end="24dp" />
 
     <androidx.constraintlayout.widget.Guideline
-        android:id="@+id/guideline10"
+        android:id="@+id/leftguid"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:orientation="vertical"
         app:layout_constraintGuide_begin="24dp" />
+
+    <TextView
+        android:id="@+id/toptext"
+        android:layout_width="245dp"
+        android:layout_height="80dp"
+        android:text="top text text"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/midtext"
+        app:layout_constraintEnd_toStartOf="@+id/rightguid"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="@+id/leftguid"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/midtext"
+        android:layout_width="245dp"
+        android:layout_height="80dp"
+        android:text="mid text text"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/bottomtext"
+        app:layout_constraintEnd_toEndOf="@+id/toptext"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="@+id/toptext"
+        app:layout_constraintTop_toBottomOf="@+id/toptext" />
+
+    <TextView
+        android:id="@+id/bottomtext"
+        android:layout_width="245dp"
+        android:layout_height="80dp"
+        android:text="bottom text text"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/midtext"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="@+id/midtext"
+        app:layout_constraintTop_toBottomOf="@+id/midtext" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
