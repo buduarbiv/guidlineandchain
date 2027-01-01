@@ -39,7 +39,7 @@
         android:id="@+id/midtext"
         android:layout_width="245dp"
         android:layout_height="80dp"
-        android:text="mid text text"
+        android:text="a change to push"
         android:textSize="20sp"
         app:layout_constraintBottom_toTopOf="@+id/bottomtext"
         app:layout_constraintEnd_toEndOf="@+id/toptext"
